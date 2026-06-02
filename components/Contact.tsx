@@ -29,11 +29,19 @@ export default function Contact() {
           </a>
 
           <a
+            href="https://x.com/Abdulsalamdev"
+            target="_blank"
+            className="text-[#58A6FF] hover:underline"
+          >
+            Twitter: S Architect
+          </a>
+
+          <a
             href="https://linkedin.com/in/abdulsalam-akinyoola"
             target="_blank"
             className="text-[#58A6FF] hover:underline"
           >
-            LinkedIn Profile
+            LinkedIn Profile 
           </a>
         </div>
 

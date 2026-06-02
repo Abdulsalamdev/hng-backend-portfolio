@@ -88,8 +88,9 @@ This portfolio is designed to show:
 
 **S Architect**  
 Backend Engineer  
-GitHub: https://github.com/yourusername  
-LinkedIn: https://linkedin.com/in/yourusername
+GitHub: https://github.com/Abdulsalamdev 
+LinkedIn: https://linkedin.com/in/abdulsalam-akinyoola
+X: https://x.com/Abdulsalamdev
 
 ---
 
